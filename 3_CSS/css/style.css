@@ -1,0 +1,62 @@
+/* 4 - External CSS */
+body {
+    padding-bottom: 500px;
+}
+h3 {
+    color: green;
+}
+
+p {
+    color: blue;
+}
+
+/* Classes */
+.paragrafo {
+    background-color: black;
+    color: aqua;
+    padding: 5px;
+}
+
+/* Id */
+#titulo-exclusivo {
+    background-color: purple;
+    color: yellow;
+    padding: 10px;
+}
+
+/* Ordem dos seletores */
+h2 {
+    border-bottom: 2px solid red;
+
+}
+
+.titulo {
+    border-bottom: 3px solid blue;
+}
+
+#algum-titulo {
+    border-bottom: 4px solid green;
+}
+
+/* Nome de cor */
+.color-name {
+    color:rgb(255, 0, 51)
+}
+
+/* Hex */
+.hex {
+    color: #024b41;
+}
+
+.hex-2 {
+    color: #456da9;
+}
+
+/* Mais sobre o hex */
+.simple-hex {
+    color: #333;
+}
+
+.simple-hex-2 {
+    color: #a5f;
+}
